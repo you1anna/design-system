@@ -17,3 +17,4 @@ Key points:
   `npm run check:css`.
 - Public API is the `src/index.ts` barrel; React stays a peer dependency.
 - Publishing/releases are Robin-gated — ask first.
+- This repository is public: obey the "Public repository" rules in `AGENTS.md` before a commit.

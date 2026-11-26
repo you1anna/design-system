@@ -51,6 +51,16 @@ npm run check:css   # dist/index.css must ship tokens + component rules
 - `.npmrc` maps the scope to GitHub Packages; it holds **no** token. Auth is env-only
   (`NODE_AUTH_TOKEN`). Never commit a token.
 
+## Public repository
+
+This repository is public. Each commit, commit message, branch and author address is published.
+
+- Do not commit personal data or private intent, for example career, legal, health or money matters.
+- Do not add host paths, machine names, network addresses, credentials, session URLs or names of
+  private repositories.
+- Use the GitHub noreply address as the commit author. Use synthetic data in examples and tests.
+- If you are not sure that content is safe to publish, stop and ask Robin.
+
 ## Don't change without asking
 
 - The publish target/registry, the package name/scope, or the peer-dependency stance.

@@ -1,6 +1,7 @@
 # CLAUDE.md — design-system
 
-See `AGENTS.md` for the full agent contract. Quick orientation for Claude Code:
+See `AGENTS.md` for the full agent contract. This repository is public: before a commit, obey the
+"Public repository" rules in `AGENTS.md`. Quick orientation for Claude Code:
 
 - **What this is:** a standalone React + TypeScript component library on CSS-variable tokens,
   published to GitHub Packages as `@you1anna/design-system` and consumed by version.
